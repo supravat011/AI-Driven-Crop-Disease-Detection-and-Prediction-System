@@ -492,8 +492,6 @@ H  = Healthy
 ![History](./screenshots/history.png)
 *Historical disease tracking and analytics*
 
-> **Note**: Add actual screenshots to a `screenshots` folder in your repository
-
 ---
 
 ## 🔐 Security & Privacy
@@ -611,27 +609,6 @@ Copyright (c) 2024 AI Crop Disease Detection Team
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
 in the Software without restriction...
-```
-
----
-
-## 👥 Team
-
-- **Project Lead**: [Your Name]
-- **ML Engineers**: [Team Members]
-- **Full Stack Developers**: [Team Members]
-- **UI/UX Designers**: [Team Members]
-
----
-
-## 📞 Contact
-
-For questions, support, or collaboration:
-
-- **Email**: support@cropdiseaseai.com
-- **GitHub Issues**: [Create an issue](https://github.com/supravat011/AI-Driven-Crop-Disease-Detection-and-Prediction-System/issues)
-- **Documentation**: [Wiki](https://github.com/supravat011/AI-Driven-Crop-Disease-Detection-and-Prediction-System/wiki)
-- **Twitter**: [@CropDiseaseAI](https://twitter.com/cropdiseaseai)
 
 ---
 
